@@ -3,6 +3,15 @@
 # PUT /api/v1/settings/mcp-servers bodies. Discovery-only — never executed against.
 mcp_servers:
   - type: remote
+    name: ownstack
+    logo: https://ownstack.org/favicon.svg
+    url: https://api.ownstack.org/mcp
+    description: Deploy apps, read app logs, list stacks and databases, and run backups on your own infrastructure.
+    auth:
+      type: header
+      headers:
+        Authorization: Bearer YOUR_OWNSTACK_API_TOKEN
+  - type: remote
     name: linear
     logo: https://assets.production.truefoundry.com/linear.svg
     url: https://mcp.linear.app/mcp
